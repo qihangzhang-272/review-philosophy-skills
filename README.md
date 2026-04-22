@@ -71,6 +71,27 @@ A finding should only become `CONFIRMED` when there is a real code path, trigger
 6. Update `QUEUE.md` and `STATE.md`.
 7. Repeat in the next agent session from the state files, not from scratch.
 
+## Examples
+
+The installable skill folders are intentionally small. Each skill currently consists of a single `SKILL.md` file.
+
+Generated review logs are not part of the installed skill itself; they are runtime output created inside the target project. This repository includes curated examples so readers can inspect the expected output shape:
+
+```text
+examples/
+├── macro-chain-review/
+│   └── review-log/
+│       ├── STATE.md
+│       ├── QUEUE.md
+│       ├── chains/
+│       ├── evidence/
+│       └── rounds/
+└── adversarial-review/
+    └── evidence-based-stability-report.md
+```
+
+The macro example shows a multi-round state-machine flow. The adversarial example shows how a stability hypothesis becomes a confirmed issue only after concrete code evidence is recorded.
+
 ## Installation
 
 Clone or download this repository, then copy the skill folders into your agent skills directory.
@@ -97,6 +118,10 @@ skills/
 │   └── SKILL.md
 └── adversarial-review/
     └── SKILL.md
+
+examples/
+├── macro-chain-review/
+└── adversarial-review/
 ```
 
 ## Design Notes
@@ -112,4 +137,3 @@ The intended review discipline is narrow, resumable, and evidence-aware.
 ## License
 
 MIT
-

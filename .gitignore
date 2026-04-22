@@ -4,7 +4,7 @@
 
 # Generated review workspaces and local investigation output
 *-workspace/
-review-log/
+/review-log/
 skill-review-conclusion.md
 
 # OS/editor noise
