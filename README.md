@@ -73,7 +73,7 @@ A finding should only become `CONFIRMED` when there is a real code path, trigger
 
 ## Examples
 
-The installable skill folders are intentionally small. Each skill currently consists of a single `SKILL.md` file.
+The installable skill folders use progressive disclosure: each skill has a concise `SKILL.md`, with detailed reference material in `references/` loaded only when needed.
 
 Generated review logs are not part of the installed skill itself; they are runtime output created inside the target project. This repository includes curated examples so readers can inspect the expected output shape:
 
@@ -115,9 +115,14 @@ Copy-Item -Recurse .\skills\adversarial-review "$env:USERPROFILE\.codex\skills\"
 ```text
 skills/
 ├── macro-chain-review/
-│   └── SKILL.md
+│   ├── SKILL.md
+│   └── references/
+│       ├── chain-boundary-examples.md
+│       └── state-machine.md
 └── adversarial-review/
-    └── SKILL.md
+    ├── SKILL.md
+    └── references/
+        └── hypothesis-library.md
 
 examples/
 ├── macro-chain-review/
