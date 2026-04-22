@@ -1,4 +1,4 @@
-# Chain Review Skills
+# Review Philosophy Skills
 
 Two agent skills for long-running code review work:
 
