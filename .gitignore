@@ -1,0 +1,14 @@
+.claude/
+*.log
+*.tmp
+
+# Generated review workspaces and local investigation output
+*-workspace/
+review-log/
+skill-review-conclusion.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
