@@ -1,5 +1,7 @@
 # Review Philosophy Skills
 
+[中文说明](README.zh-CN.md)
+
 Two agent skills for long-running code review work:
 
 - `macro-chain-review`: track one critical call chain over time with a state machine and task queue.
@@ -127,7 +129,22 @@ skills/
 examples/
 ├── macro-chain-review/
 └── adversarial-review/
+
+docs/
+└── en/
+    ├── macro-chain-review.md
+    ├── adversarial-review.md
+    └── references/
 ```
+
+## Language Versions
+
+- `README.md`: English overview.
+- `README.zh-CN.md`: Chinese overview.
+- `skills/`: canonical installable Chinese skill files.
+- `docs/en/`: English documentation translations for the skill instructions and reference material.
+
+The installable skill folders are kept in one canonical language to avoid duplicate skill names and triggering ambiguity. If you want installable English skill variants, copy the translated docs into new skill folders with distinct names, such as `macro-chain-review-en`.
 
 ## Design Notes
 
